@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: daily_rides
+    description: One row per New York date.
+    columns:
+      - name: ride_date
+        data_tests:
+          - not_null
+          # TODO Task 2: add the test that blocks a date appearing twice.
+      - name: rides
+        data_tests:
+          - not_null

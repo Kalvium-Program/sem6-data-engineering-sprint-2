@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    description: Landed exactly as the sources sent them. dbt never changes these tables.
+    tables:
+      - name: rides
+        description: >
+          One row per ride record received. The operator resends a ride when it
+          corrects it, with a higher updated_at. All copies stay in raw.

@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    description: Landed exactly as the sources sent them. dbt never changes these tables.
+    tables:
+      - name: rides
+        description: One row per trip line. started_at is text in UTC, such as 2026-03-02T03:15:00Z.
+      - name: weather_daily
+        description: One row per date. prcp is text in mm; T = trace (too small to measure), blank = not reported.
