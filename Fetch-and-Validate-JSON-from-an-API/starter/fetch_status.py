@@ -7,14 +7,14 @@ URL = sys.argv[1] if len(sys.argv) > 1 else "http://127.0.0.1:8002/gbfs/station_
 
 
 def fetch_status(url):
-    # TODO (Task 2): make this safe. See the assignment.
+    # TODO: make this safe. See the assignment.
     response = requests.get(url)
     return response.json()
 
 
 def problem_with(station):
     """Return None if the station record is usable, or a short reason if it is not."""
-    # TODO (Task 2): check the record. See the assignment.
+    # TODO: check the record. See the assignment.
     return None
 
 
