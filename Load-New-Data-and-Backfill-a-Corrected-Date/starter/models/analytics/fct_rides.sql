@@ -25,7 +25,7 @@ from current_slice
 
 {% if is_incremental() %}
   {% if var('start_date', none) %}
--- TODO Task 2: replay one bounded window of New York dates, [start_date, end_date).
+-- TODO: replay one bounded window of New York dates, [start_date, end_date).
 -- Replace the line below with a half-open filter on ride_date.
 where false
   {% else %}

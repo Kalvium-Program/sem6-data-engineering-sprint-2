@@ -25,5 +25,5 @@ with DAG(
     # Dependencies: what must finish before what.
     load_raw >> build_candidate
     build_candidate >> check_candidate
-    # TODO Task 2: one dependency is missing. Publication must wait for the check.
+    # TODO: one dependency is missing. Publication must wait for the check.
     build_candidate >> publish_report

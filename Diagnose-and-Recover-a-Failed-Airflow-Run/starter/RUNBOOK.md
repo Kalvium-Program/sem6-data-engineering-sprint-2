@@ -12,7 +12,7 @@ Find the last error line in the log.
 
 ## Step 3: Fix it
 
-<!-- TODO Task 3: this step is unclear. Rewrite it as two cases, one per error type,
+<!-- TODO: this step is unclear. Rewrite it as two cases, one per error type,
      saying what to do in each and when to rerun. -->
 Rerun the DAG.
 
